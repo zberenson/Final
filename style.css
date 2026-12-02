@@ -1,0 +1,145 @@
+
+/* Removes default spacing from the page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main webpage appearance */
+body {
+    background-color: #08090D;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Main title */
+h1 {
+    font-size: 65px;
+    font-weight: lighter;
+    letter-spacing: 15px;
+    margin-top: 45px;
+    transition: letter-spacing 0.5s;
+}
+
+/* Small subtitle under the title */
+.subtitle {
+    color: #9299A8;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* Main room where the interaction happens */
+.room {
+    width: 80%;
+    max-width: 900px;
+    height: 380px;
+    background-color: #151923;
+    margin: 45px auto 20px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #252B38;
+}
+
+/* Light surrounding the person */
+.light {
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(
+        circle,
+        rgba(210, 215, 230, 0.35),
+        rgba(120, 130, 150, 0.08),
+        transparent 70%
+    );
+
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.4s, height 0.4s;
+}
+
+/* Person's head */
+.head {
+    width: 25px;
+    height: 25px;
+    background-color: #D5D8DF;
+    border-radius: 50%;
+    margin: auto;
+}
+
+/* Person's body */
+.body {
+    width: 35px;
+    height: 65px;
+    background-color: #AEB5C2;
+    margin: 5px auto;
+    border-radius: 10px 10px 3px 3px;
+}
+
+/* Person's legs */
+.legs {
+    width: 35px;
+    height: 35px;
+    border-left: 12px solid #AEB5C2;
+    border-right: 12px solid #AEB5C2;
+    margin: -5px auto;
+}
+
+/* Keeps the person in the middle of the room */
+.person {
+    position: absolute;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+/* Instructions */
+.instructions {
+    color: #7B8494;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+/* Dictionary definition section */
+.definition {
+    margin: 65px auto;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.definition h2 {
+    font-size: 20px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+.definition p {
+    color: #9299A8;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Makes the website work better on smaller screens */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 35px;
+        letter-spacing: 7px;
+    }
+
+    .room {
+        width: 90%;
+        height: 300px;
+    }
+
+    .instructions {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}
